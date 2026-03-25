@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>AMAS</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>AMAS</h1>
+
+    <nav>
+      <a href="#nicio" onclick="abrirAba('inicio')">Início</a>
+      <a href="#sobre" onclick="abrirAba('sobre')">Sobre</a>
+      <a href="#sobre" onclick="abrirAba('beneficios')">Benefícios</a>
+      <a href="#beneficios" onclick="abrirAba('contato')">Contato</a>
+      <a href="#contanto" onclick="abrirAba('registro')">Registrar-se</a>
+    </nav>
+
+    <div>
+      <button id="darkBtn">🌙</button>
+    </div>
+  </header>
+
+  <!-- INICIO -->
+  <section id="inicio" class="aba ativa banner">
+    <a href="#inicio"></a>
+    <h2>Fortalecendo São Sebastião</h2>
+    <p>Juntos somos mais fortes</p>
+    <button onclick="abrirAba('contato')">
+      Quero me tornar associado
+    </button>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="aba">
+    <a href="#sobre"></a>
+    <h2>Sobre a AMAS</h2>
+    <p><b>Missão:</b> Fortalecer a comunidade</p>
+    <p><b>Visão:</b> Crescimento coletivo</p>
+    <p><b>Valores:</b> União, respeito e desenvolvimento</p>
+  </section>
+
+  <!-- BENEFÍCIOS -->
+  <section id="inicio" class="aba ativa banner">
+    <h2>Fortalecendo São Sebastião</h2>
+    <p>Juntos somos mais fortes</p>
+    <button onclick="abrirAba('contato')">
+      Quero me tornar associado
+    </button>
+  </section>
+
+  <section id="sobre" class="aba">...</section>
+    <h2>Sobre a AMAS</h2>
+    <p><b>Missão:</b> Fortalecer a comunidade</p>
+    <p><b>Visão:</b> Crescimento coletivo</p>
+    <p><b>Valores:</b> União, respeito e desenvolvimento</p>
+  </section>
+
+  <section id="beneficios" class="aba">...</section>
+    <h2>Benefícios</h2>
+    <ul>
+      <li>Participação em projetos</li>
+      <li>Descontos em parceiros</li>
+      <li>Reconhecimento</li>
+    </ul>
+  </section>
+
+  <section id="contato" class="aba">...</section>
+    <h2>Seja um associado</h2>
+    ...
+  </section>
+
+  <!-- REGISTRO -->
+  <section id="registro" class="aba">
+    <h2>Registrar-se</h2>
+
+    <input type="text" placeholder="Nome"><br><br>
+    <input type="email" placeholder="Email"><br><br>
+    <input type="password" placeholder="Senha"><br><br>
+    <input type="password" placeholder="Confirmar senha"><br><br>
+
+    <button onclick="registrar()">Cadastrar</button>
+
+    <p id="msgRegistro"></p>
+  </section>
+
+  <script src="js/estrutura.js"></script>
+
+</body>
+</html>
